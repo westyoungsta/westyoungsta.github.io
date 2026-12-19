@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEST YOUNGSTA | Official Artist Links</title>
+  <!-- Google Fonts for clean bold typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons for Social Media Logos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #080808;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Full Page Background (Image 1) */
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      background: url('1000153141.png') center center / cover no-repeat;
+      filter: grayscale(100%) contrast(1.1);
+      opacity: 0.14;
+      z-index: -2;
+    }
+
+    .bg-overlay {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at top, rgba(20, 20, 20, 0.72), rgba(5, 5, 5, 0.94));
+      z-index: -1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      padding: 36px 20px 50px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Brand Monogram Logo (Image 2) */
+    .brand-logo {
+      width: 68px;
+      height: 68px;
+      object-fit: contain;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+      background: #000;
+    }
+
+    /* Main Profile Pic (Image 3) */
+    .profile-pic {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.8);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .bio {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: #c8c8c8;
+      margin-bottom: 28px;
+      background: rgba(18, 18, 18, 0.65);
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(6px);
+    }
+
+    .bio p + p {
+      margin-top: 10px;
+    }
+
+    .section-title {
+      width: 100%;
+      text-align: left;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #9e9e9e;
+      margin: 18px 0 12px 4px;
+    }
+
+    .links-group {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      padding: 15px 18px;
+      background: rgba(25, 25, 25, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      letter-spacing: 0.5px;
+      transition: all 0.25s ease;
+      backdrop-filter: blur(8px);
+      position: relative;
+    }
+
+    .link-btn i {
+      font-size: 1.25rem;
+      position: absolute;
+      left: 20px;
+    }
+
+    .link-btn:hover {
+      background: #ffffff;
+      color: #000000;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15);
+    }
+
+    /* Platform Hover Icon Colors */
+    .spotify i { color: #1DB954; }
+    .apple i { color: #FA243C; }
+    .youtube i { color: #FF0000; }
+    .instagram i { color: #E4405F; }
+    .facebook i { color: #1877F2; }
+    .x-twitter i { color: #ffffff; }
+
+    .link-btn:hover i {
+      color: #000000;
+    }
+
+    /* Release Cards */
+    .release-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, rgba(35, 35, 35, 0.88), rgba(15, 15, 15, 0.92));
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      color: #ffffff;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .release-card:hover {
+      border-color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .release-info {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .release-info i {
+      font-size: 1.5rem;
+    }
+
+    .release-name {
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+
+    .release-platform {
+      font-size: 0.75rem;
+      color: #aaaaaa;
+      margin-top: 2px;
+    }
+
+    .play-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Footer with Full Name Trademark Logo (Image 4) */
+    footer {
+      margin-top: 40px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .trademark-logo {
+      width: 190px;
+      max-width: 75%;
+      height: auto;
+      opacity: 0.92;
+      border-radius: 6px;
+    }
+
+    .copyright {
+      font-size: 0.78rem;
+      color: #888888;
+      letter-spacing: 0.6px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Full Page Background -->
+  <div class="bg-layer"></div>
+  <div class="bg-overlay"></div>
+
+  <main class="container">
+    <!-- Brand Artist Logo (Image 2) -->
+    <img src="1000156753.png" alt="WY Logo" class="brand-logo" />
+
+    <!-- Main Profile Picture (Image 3) -->
+    <img src="1000153135.png" alt="West Youngsta" class="profile-pic" />
+
+    <!-- Artist Name -->
+    <h1>WEST YOUNGSTA</h1>
+
+    <!-- Bio -->
+    <div class="bio">
+      <p>West Youngsta aka Geetansh Singh is an independent Indian rapper, singer-songwriter, music producer, composer, and audio engineer based in New Delhi, India.</p>
+      <p>Beginning his music journey during higher schooling in 2025, and Indian independent music scene. His sound bridges the gap between underground hip hop, melodic trap, and melodic R&amp;B, lo-fi, and indie pop. Writing effortlessly across Hindi and English.</p>
+    </div>
+
+    <!-- Social Links -->
+    <div class="section-title">Stream &amp; Connect</div>
+    <div class="links-group">
+      <a href="https://open.spotify.com/artist/1MZGNfB4w8PIviaRtIPBDV?si=A4Wf2L5YQh6ZZwnCEhSYRA&utm_source=copy-link&sci=spotify%3Acard-config%3A4dqecMCx2eXtyu8jd2LPI5" target="_blank" rel="noopener" class="link-btn spotify">
+        <i class="fa-brands fa-spotify"></i> Spotify
+      </a>
+      <a href="https://music.apple.com/us/artist/west-youngsta/6836353484" target="_blank" rel="noopener" class="link-btn apple">
+        <i class="fa-brands fa-apple"></i> Apple Music
+      </a>
+      <a href="https://youtube.com/@westyoungsta?si=GMGb0n2aGFQoibOx" target="_blank" rel="noopener" class="link-btn youtube">
+        <i class="fa-brands fa-youtube"></i> YouTube
+      </a>
+      <a href="https://www.instagram.com/westyoungsta?gwpx=MXZxaXFmaGFvbThsbQ==" target="_blank" rel="noopener" class="link-btn instagram">
+        <i class="fa-brands fa-instagram"></i> Instagram
+      </a>
+      <a href="https://www.facebook.com/share/1A7LSbsJSk/" target="_blank" rel="noopener" class="link-btn facebook">
+        <i class="fa-brands fa-facebook"></i> Facebook
+      </a>
+      <a href="https://x.com/WestYoungsta" target="_blank" rel="noopener" class="link-btn x-twitter">
+        <i class="fa-brands fa-x-twitter"></i> X
+      </a>
+    </div>
+
+    <!-- Latest Releases -->
+    <div class="section-title">Latest Releases</div>
+    <div class="links-group">
+      <a href="https://youtu.be/ClZmV5B-Omw?si=unFV_UKlsMBzHi3W" target="_blank" rel="noopener" class="release-card youtube">
+        <div class="release-info">
+          <i class="fa-brands fa-youtube"></i>
+          <div>
+            <div class="release-name">TERA Hi Hoon Na</div>
+            <div class="release-platform">Watch on YouTube</div>
+          </div>
+        </div>
+        <span class="play-badge">Play</span>
+      </a>
+
+      <a href="https://open.spotify.com/track/6McE9ZMVMSbmAMP8RhdYnK?si=xfhGeRDESAacgT6odLFWkw&utm_source=copy-link&sci=spotify%3Acard-config%3A2LbMEr3lBUT1vYEU7YeHOj" target="_blank" rel="noopener" class="release-card spotify">
+        <div class="release-info">
+          <i class="fa-brands fa-spotify"></i>
+          <div>
+            <div class="release-name">TERA INTEZAAR</div>
+            <div class="release-platform">Stream on Spotify</div>
+          </div>
+        </div>
+        <span class="play-badge">Listen</span>
+      </a>
+    </div>
+
+    <!-- Footer with Full Name Trademark Logo (Image 4) -->
+    <footer>
+      <img src="1000156754.png" alt="West Youngsta Logo" class="trademark-logo" />
+      <p class="copyright">&copy; West Youngsta &nbsp;|&nbsp; &#8471; West Youngsta</p>
+    </footer>
+  </main>
+</body>
+</html>
