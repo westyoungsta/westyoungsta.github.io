@@ -21,20 +21,20 @@
     }
 
     /* Full Page Fixed Background on Every Page */
-    .bg-layer {
-      position: fixed;
-      inset: 0;
-      background: url('1000153141.png') center center / contain no-repeat;
-      filter: grayscale(100%) contrast(1.05);
-      opacity: 0.42;
-      z-index: -2;
-    }
-    .bg-overlay {
-      position: fixed;
-      inset: 0;
-      background: radial-gradient(circle at top, rgba(16, 16, 16, 0.72), rgba(5, 5, 5, 0.96));
-      z-index: -1;
-    }
+ .bg-layer {
+   position: fixed;
+   inset: 0;
+   background: url('1000153141.png') center center / cover no-repeat;
+   filter: grayscale(100%) contrast(1.1);
+   opacity: 0.14;
+   z-index: -2;
+ }
+ .bg-overlay {
+   position: fixed;
+   inset: 0;
+   background: radial-gradient(circle at top, rgba(16, 16, 16, 0.72), rgba(5, 5, 5, 0.96));
+   z-index: -1;
+ }
 
     /* Sticky Navbar: WY Logo Top-Left, Page Options Front-Up / Right */
     header {
