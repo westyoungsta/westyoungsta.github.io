@@ -407,6 +407,34 @@
       mix-blend-mode: screen;
     }
 
+    /* Footer Social Icons */
+    .footer-socials {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+    .footer-socials a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.05);
+      color: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .footer-socials a:hover {
+      background: #fff;
+      color: #000;
+      border-color: #fff;
+      transform: translateY(-2px);
+    }
+
     .legal-links {
       display: flex;
       gap: 18px;
@@ -632,7 +660,7 @@
       <div class="coming-soon-box">
         <i class="fa-solid fa-shirt"></i>
         <h2>Coming Soon</h2>
-        <p>Official West Youngsta &amp; Omniscope Studio apparel drops will launch here soon.</p>
+        <p>Official West Youngsta apparel drops will launch here soon.</p>
       </div>
     </section>
 
@@ -669,12 +697,18 @@
 
       <img src="1000156754.png" alt="West Youngsta Full Logo" class="trademark-logo" />
 
+      <div class="footer-socials" aria-label="Social Media Links">
+        <a href="https://www.instagram.com/westyoungsta?gwpx=MXZxaXFmaGFvbThsbQ==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/1A7LSbsJSk/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://x.com/WestYoungsta" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+
       <div class="legal-links">
         <button onclick="openModal('privacy')">Privacy Policy</button>
         <button onclick="openModal('terms')">Terms &amp; Conditions</button>
       </div>
 
-      <p class="copyright">&copy; 2026 West Youngsta / Omniscope Studio &nbsp;|&nbsp; &#8471; 2026 West Youngsta / Omniscope Studio</p>
+      <p class="copyright">&copy; 2026 West Youngsta &nbsp;|&nbsp; &#8471; 2026 West Youngsta</p>
     </div>
   </footer>
 
@@ -713,10 +747,10 @@
       const body = document.getElementById('modalBody');
       if (type === 'privacy') {
         title.textContent = 'Privacy Policy';
-        body.textContent = 'This official website for West Youngsta (Omniscope Studio) respects your privacy. No personal tracking data is sold or shared. Newsletter emails, when enabled, are used solely for release updates and announcements.';
+        body.textContent = 'This official website for West Youngsta respects your privacy. No personal tracking data is sold or shared. Newsletter emails, when enabled, are used solely for release updates and announcements.';
       } else {
         title.textContent = 'Terms & Conditions';
-        body.textContent = 'All music, artwork, logos, and branding displayed on this site are the intellectual property of © 2026 West Youngsta / Omniscope Studio. Unauthorized reproduction or distribution is prohibited.';
+        body.textContent = 'All music, artwork, logos, and branding displayed on this site are the intellectual property of © 2026 West Youngsta. Unauthorized reproduction or distribution is prohibited.';
       }
       document.getElementById('legalModal').classList.add('open');
     }
